@@ -1,0 +1,6 @@
+JobTitle,Skills,Description,Category
+Junior Data Analyst,Python SQL Excel,"Analyze datasets, create reports, and support business decisions.",Data Analyst
+Junior Machine Learning Engineer,Python Pandas Scikit-learn,"Build and train machine learning models.",Engineer
+Data Scientist,Python ML Statistics,"Develop predictive models and analyze complex datasets.",Data Scientist
+Software Engineer,Python Git APIs,"Develop backend systems and maintain software.",Engineer
+ML Engineer,Python TensorFlow PyTorch,"Deploy and optimize ML models in production.",Engineer
